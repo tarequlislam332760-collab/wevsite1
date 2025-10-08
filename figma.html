@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sale Fever | eCommerce</title>
+  <link rel="stylesheet" href="figma.css" />
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header class="hero-section">
+    <div class="hero-text">
+      <h3 class="sale-banner">--- SALE FEVER ---</h3>
+      <h1>Purchase TK 200 or above & get <span>20% off</span></h1>
+      <p class="promo">Use Promo Code</p>
+      <button class="promo-btn">SELL200</button>
+    </div>
+    <div class="hero-img">
+      <img src="img1.png" alt="Hero Image">
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <!-- Kitchenware -->
+    <section class="product-section">
+      <h2>Kitchenware</h2>
+      <div class="product-grid" id="kitchenware">
+        <!-- Product Cards -->
+        <div class="product-card" data-name="K. Accessories" data-price="39">
+          <img src="pic1.png" alt="K. Accessories">
+          <h4>K. Accessories</h4>
+          <p class="price">39.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="product-card" data-name="K. Accessories" data-price="49">
+          <img src="pic2.png" alt="K. Accessories">
+          <h4>K. Accessories</h4>
+          <p class="price">49.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="product-card" data-name="Home Cooker" data-price="25">
+          <img src="pic3.png" alt="Home Cooker">
+          <h4>Home Cooker</h4>
+          <p class="price">25.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Furniture -->
+    <section class="product-section">
+      <h2>Furniture</h2>
+      <div class="product-grid">
+        <div class="product-card" data-name="Flexible Sofa" data-price="339">
+          <img src="pic4.png" alt="Flexible Sofa">
+          <h4>Flexible Sofa</h4>
+          <p class="price">339.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="product-card" data-name="Children Play" data-price="299">
+          <img src="pic5.png" alt="Children Play">
+          <h4>Children Play</h4>
+          <p class="price">299.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="product-card" data-name="Relax Chair" data-price="185">
+          <img src="pic6.png" alt="Relax Chair">
+          <h4>Relax Chair</h4>
+          <p class="price">185.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sportswear -->
+    <section class="product-section">
+      <h2>Sportswear</h2>
+      <div class="product-grid">
+        <div class="product-card" data-name="Jersey Set" data-price="69">
+          <img src="pic7.jpg" alt="Jersey Set">
+          <h4>Full Jersey Set</h4>
+          <p class="price">69.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="product-card" data-name="Under Styles" data-price="49">
+          <img src="pic10.jpg" alt="Under Styles">
+          <h4>Ander Styles</h4>
+          <p class="price">49.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+
+        <div class="product-card" data-name="Sports Cates" data-price="159">
+          <img src="pic9.jpg" alt="Sports Cates">
+          <h4>Sports Cates</h4>
+          <p class="price">159.00 TK</p>
+          <button class="order-btn">Order Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+      <h2>Cart Summary</h2>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="coupon-area">
+        <input type="text" id="coupon" placeholder="Enter coupon code">
+        <button id="apply-coupon">Apply</button>
+      </div>
+      <div class="totals">
+        <p>Total Price: <span id="total-price">0.00 TK</span></p>
+        <p>Discount: <span id="discount">0.00 TK</span></p>
+        <p>Grand Total: <span id="grand-total">0.00 TK</span></p>
+      </div>
+      <button class="purchase-btn">Make Purchase</button>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Sale Fever. All rights reserved.</p>
+    <p>Contact: <a href="mailto:info@sale-fever.com">info@sale-fever.com</a></p>
+  </footer>
+
+  <script src="figma.js"></script>
+</body>
+</html>
